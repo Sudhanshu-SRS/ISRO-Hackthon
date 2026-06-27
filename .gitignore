@@ -1,0 +1,34 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp*
+
+# Production build outputs
+dist/
+build/
+out/
+.next/
+
+# Python caching & environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+ENV/
+*.joblib
+*.pkl
+
+# Local database files & logs
+backend/data/
+db.json
+*.log
+.system_generated/
+
+# OS files
+.DS_Store
+Thumbs.db
